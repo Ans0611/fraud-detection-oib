@@ -1,0 +1,67 @@
+[build-system]
+requires = ["hatchling>=1.24.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "fraud-detection"
+version = "0.1.0"
+description = "Fraud detection and PDF font analysis utilities."
+readme = "README.md"
+requires-python = ">=3.11"
+
+dependencies = [
+  "fastapi>=0.115.0",
+  "httpx",
+  "openai>=2.26.0",
+  "pillow>=11.1.0",
+  "pdfplumber>=0.11.0",
+  "pydantic>=2.0",
+  "pymupdf>=1.27.2",
+  "pypdf>=6.8.0",
+  "pypdfium2>=4.30.1",
+  "python-dotenv>=1.2.2",
+  "uvicorn[standard]>=0.34.0",
+  "python-multipart>=0.0.20",
+  "pyyaml>=6.0",
+  "aiohttp>=3.13.3",
+  "pytest>=9.0.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "black>=24.10.0",
+  "ipykernel>=6.29.5",
+  "ipywidgets>=8.1.5",
+  "pytest>=8.3.5",
+  "pytest-asyncio",
+  "ruff",
+  "tqdm>=4.67.1",
+]
+
+[project.scripts]
+font-analysis = "font_analysis.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = [
+  "src/font_analysis",
+  "src/metadata_analysis",
+  "src/language_tool",
+  "src/spacing_detection",
+  "backend"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.black]
+line-length = 88
+target-version = ["py311"]
+
+[tool.uv]
+package = true
+
+[dependency-groups]
+dev = [
+  "fpdf2>=2.8.7",
+  "pymupdf>=1.25",
+]

@@ -1,0 +1,262 @@
+{
+  "analysis_count": 2,
+  "results": [
+    {
+      "image": "Font_misallignment_2.png",
+      "fraud_score": 0.3253,
+      "summary": "The document exhibits minor spacing inconsistencies, primarily in section gaps and word spacing in the header and address block. These anomalies are subtle and likely due to design or typesetting choices rather than digital manipulation. Overall, there is no strong evidence of forgery or assembly from multiple sources.",
+      "signals": {
+        "header_word_spacing_irregular": {
+          "severity": 2,
+          "evidence": "Minor unevenness in word spacing in the main header 'Business Account Statement', especially between 'Account' and 'Statement'.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [
+            {
+              "where": "between 'Account' and 'Statement' in the main header",
+              "expected": "Consistent spacing matching the gap between 'Business' and 'Account'",
+              "observed": "Slightly larger gap between 'Account' and 'Statement' compared to previous word gaps"
+            }
+          ],
+          "reasoning": "The spacing is mostly uniform, but a slightly larger gap between 'Account' and 'Statement' could indicate manual adjustment or font rendering inconsistency. The anomaly is minor and does not strongly suggest forgery.",
+          "score_contribution": 0.0894
+        },
+        "header_letter_spacing_irregular": {
+          "severity": 1,
+          "evidence": "Letter spacing in header words appears generally consistent, with only minor variation.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [],
+          "reasoning": "No significant kerning or tracking anomalies are visible in the header. The minor variation is within normal typesetting tolerance and does not indicate manipulation.",
+          "score_contribution": 0.0474
+        },
+        "header_baseline_misaligned": {
+          "severity": 0,
+          "evidence": "No anomaly detected.",
+          "locations": [],
+          "position_details": [],
+          "reasoning": "All header characters sit on a common baseline, with no visible misalignment. This suggests standard digital typesetting.",
+          "score_contribution": 0.0
+        },
+        "body_word_spacing_irregular": {
+          "severity": 1,
+          "evidence": "Word spacing in body paragraphs is generally uniform, with only slight variation in the address block.",
+          "locations": [
+            "address block",
+            "account summary section"
+          ],
+          "position_details": [
+            {
+              "where": "between 'STATIONA' and 'MONTREAL' in address block",
+              "expected": "Standard spacing between words",
+              "observed": "Slightly tighter gap compared to other lines"
+            }
+          ],
+          "reasoning": "The minor variation in word spacing is likely due to font or layout constraints, not digital manipulation. No strong evidence of forgery.",
+          "score_contribution": 0.0379
+        },
+        "body_line_spacing_inconsistent": {
+          "severity": 2,
+          "evidence": "Line spacing in the address block and account summary section shows minor inconsistency, especially between address lines.",
+          "locations": [
+            "address block",
+            "account summary section"
+          ],
+          "position_details": [
+            {
+              "where": "between 'TORONTO, ON' and 'M5V 2A7' in address block",
+              "expected": "Equal vertical gap as previous lines",
+              "observed": "Slightly larger vertical gap"
+            }
+          ],
+          "reasoning": "The inconsistency is minor and likely due to formatting choices rather than digital alteration. It does not strongly suggest forgery.",
+          "score_contribution": 0.0447
+        },
+        "body_paragraph_spacing_inconsistent": {
+          "severity": 1,
+          "evidence": "Paragraph gaps are mostly uniform, with only slight variation between the account summary and transaction details.",
+          "locations": [
+            "account summary section"
+          ],
+          "position_details": [],
+          "reasoning": "The paragraph spacing is consistent overall, with minor variation that does not indicate manipulation.",
+          "score_contribution": 0.0253
+        },
+        "section_gap_inconsistent": {
+          "severity": 2,
+          "evidence": "The gap between the orange header and the white body is larger than other section gaps, and the gap between the account summary and transaction table is slightly uneven.",
+          "locations": [
+            "top header/body transition",
+            "account summary/transaction table"
+          ],
+          "position_details": [
+            {
+              "where": "between orange header and white body",
+              "expected": "Standard section gap",
+              "observed": "Significantly larger gap"
+            },
+            {
+              "where": "between account summary and transaction table",
+              "expected": "Uniform section gap",
+              "observed": "Slightly smaller gap"
+            }
+          ],
+          "reasoning": "Section gaps are not perfectly uniform, but the variation is likely due to design layout rather than forgery. The severity is low.",
+          "score_contribution": 0.0358
+        },
+        "character_spacing_anomaly": {
+          "severity": 0,
+          "evidence": "No anomaly detected.",
+          "locations": [],
+          "position_details": [],
+          "reasoning": "Individual character spacing appears normal throughout the document, with no evidence of per-character editing.",
+          "score_contribution": 0.0
+        },
+        "overall_spacing_suspicion": {
+          "severity": 2,
+          "evidence": "Minor spacing inconsistencies are present, but none are severe or indicative of digital assembly.",
+          "locations": [
+            "top header",
+            "address block",
+            "section transitions"
+          ],
+          "position_details": [],
+          "reasoning": "The document shows minor spacing anomalies, mostly attributable to layout and font rendering. There is no strong evidence of digital manipulation or forgery.",
+          "score_contribution": 0.0447
+        }
+      }
+    },
+    {
+      "image": "Font_misallignment_spacing.png",
+      "fraud_score": 0.4608,
+      "summary": "The document exhibits moderate spacing anomalies, primarily in the header where word gaps are unusually large and inconsistent. The body and footer text are well-aligned and spaced, suggesting no manipulation in those regions. Overall, the header's irregular spacing raises suspicion of digital editing or assembly, but the rest of the document appears genuine.",
+      "signals": {
+        "header_word_spacing_irregular": {
+          "severity": 7,
+          "evidence": "The header 'Pensin  Slip for Oct/ 2025 .' shows unusually large gaps between 'Pensin', 'Slip', 'for', 'Oct/', and '2025'.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [
+            {
+              "where": "between 'Pensin' and 'Slip' in the header",
+              "expected": "Normal word spacing, consistent with typesetting standards.",
+              "observed": "Excessively large gap, visually disproportionate compared to other document text."
+            },
+            {
+              "where": "between 'Oct/' and '2025' in the header",
+              "expected": "Standard word gap.",
+              "observed": "Noticeably wider gap, suggesting manual adjustment."
+            }
+          ],
+          "reasoning": "The header displays inconsistent word spacing, particularly between 'Pensin' and 'Slip', and 'Oct/' and '2025'. Such irregularity is uncommon in professionally typeset documents and may indicate digital manipulation or assembly from multiple sources.",
+          "score_contribution": 0.1673
+        },
+        "header_letter_spacing_irregular": {
+          "severity": 3,
+          "evidence": "Minor inconsistencies in letter spacing within header words, especially in 'Pensin' and 'Slip'.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [
+            {
+              "where": "within 'Pensin' in the header",
+              "expected": "Uniform letter spacing.",
+              "observed": "Slightly uneven spacing, but not extreme."
+            }
+          ],
+          "reasoning": "There are subtle variations in letter spacing within header words, but they are not severe. This could be due to font rendering or minor editing, but does not strongly suggest forgery.",
+          "score_contribution": 0.0822
+        },
+        "header_baseline_misaligned": {
+          "severity": 2,
+          "evidence": "Slight misalignment in the baseline of header text, particularly with the period at the end.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [
+            {
+              "where": "period at the end of the header",
+              "expected": "All characters sit on a common baseline.",
+              "observed": "Period appears slightly lower than the rest of the text."
+            }
+          ],
+          "reasoning": "The baseline is mostly consistent, but the period at the end appears slightly misaligned. This is a minor anomaly and could be due to font or rendering issues rather than deliberate manipulation.",
+          "score_contribution": 0.0447
+        },
+        "body_word_spacing_irregular": {
+          "severity": 1,
+          "evidence": "No significant irregularities in word spacing within body paragraphs.",
+          "locations": [
+            "main table",
+            "footer text"
+          ],
+          "position_details": [],
+          "reasoning": "Body text word spacing appears uniform and consistent, indicating no signs of digital alteration or assembly.",
+          "score_contribution": 0.0379
+        },
+        "body_line_spacing_inconsistent": {
+          "severity": 0,
+          "evidence": "No anomaly detected.",
+          "locations": [],
+          "position_details": [],
+          "reasoning": "Line spacing in body paragraphs and table rows is consistent throughout the document, showing no evidence of manipulation.",
+          "score_contribution": 0.0
+        },
+        "body_paragraph_spacing_inconsistent": {
+          "severity": 0,
+          "evidence": "No anomaly detected.",
+          "locations": [],
+          "position_details": [],
+          "reasoning": "Paragraph spacing is uniform, with no irregular gaps between paragraphs or sections.",
+          "score_contribution": 0.0
+        },
+        "section_gap_inconsistent": {
+          "severity": 2,
+          "evidence": "Minor inconsistency in spacing between the header and the main table.",
+          "locations": [
+            "between header and main table"
+          ],
+          "position_details": [
+            {
+              "where": "gap between header and main table",
+              "expected": "Standard section gap, visually balanced.",
+              "observed": "Slightly larger than typical, but not extreme."
+            }
+          ],
+          "reasoning": "The gap between the header and main table is slightly larger than expected, but not enough to strongly suggest forgery. It may be a result of layout choices.",
+          "score_contribution": 0.0358
+        },
+        "character_spacing_anomaly": {
+          "severity": 1,
+          "evidence": "No significant character-level spacing anomalies detected.",
+          "locations": [
+            "main table",
+            "footer text"
+          ],
+          "position_details": [],
+          "reasoning": "Individual character spacing is consistent, with no evidence of per-character editing or manipulation.",
+          "score_contribution": 0.0221
+        },
+        "overall_spacing_suspicion": {
+          "severity": 5,
+          "evidence": "The header displays notable word spacing anomalies, while the rest of the document is largely consistent.",
+          "locations": [
+            "top header"
+          ],
+          "position_details": [
+            {
+              "where": "header region",
+              "expected": "Uniform word and letter spacing.",
+              "observed": "Irregular and excessive gaps between header words."
+            }
+          ],
+          "reasoning": "The most suspicious area is the header, which shows clear signs of spacing manipulation. The body and footer are consistent, reducing overall suspicion, but the header anomalies warrant moderate concern for potential digital alteration.",
+          "score_contribution": 0.0707
+        }
+      }
+    }
+  ]
+}

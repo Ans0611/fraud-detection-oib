@@ -1,0 +1,29 @@
+{
+  "score": 0.39,
+  "metadata_fields": {
+    "author": "Sayantan Das",
+    "creator": "Microsoft® PowerPoint® 2019",
+    "producer": "4-Heights™ PDF Library 3.4.0.6904",
+    "creation_date": "2026-03-08 09:56:09+05:30",
+    "mod_date": "2026-03-11 10:39:26+00:00",
+    "revisions": [
+      {
+        "revision_number": 1,
+        "author": "Sayantan Das",
+        "creator": "Microsoft® PowerPoint® 2019",
+        "producer": "Microsoft® PowerPoint® 2019",
+        "creation_date": "2026-03-08 09:56:09 UTC+05:30",
+        "mod_date": "2026-03-08 09:56:09 UTC+05:30"
+      },
+      {
+        "revision_number": 2,
+        "author": "Sayantan Das",
+        "creator": "Microsoft® PowerPoint® 2019",
+        "producer": "4-Heights™ PDF Library 3.4.0.6904",
+        "creation_date": "2026-03-08 09:56:09 UTC+05:30",
+        "mod_date": "2026-03-11 10:39:26 UTC+00:00"
+      }
+    ]
+  },
+  "reasoning": "Creator/Producer tool 'Microsoft® PowerPoint® 2019' matches suspicious software list. Creator ('Microsoft® PowerPoint® 2019') differs from Producer ('4-Heights™ PDF Library 3.4.0.6904'). Document modification date (2026-03-11 10:39:26+00:00) differs from creation date (2026-03-08 09:56:09+05:30)"
+}

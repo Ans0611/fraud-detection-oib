@@ -1,0 +1,21 @@
+{
+  "document_type": "bank-statement",
+  "language": {
+    "schema_version": "1.0.0",
+    "document_type": "bank-statement",
+    "spell_score": 0.92,
+    "grammar_score": 0.81,
+    "final_language_quality_score": 0.865,
+    "reasoning": [
+      "Spell score: 0.9200 -- based on spell-check analysis",
+      "Spelling errors found (1):",
+      "  - recieved -> received",
+      "Grammar score: 0.8100 -- based on grammar/coherence analysis",
+      "Minor article issue detected in summary paragraph.",
+      "Overall language quality: 0.8650 -- medium risk"
+    ],
+    "risk": "medium",
+    "risk_reason": "Language quality score 0.8650 indicates the document has some spelling or grammar issues that may warrant review."
+  },
+  "tool_errors": {}
+}

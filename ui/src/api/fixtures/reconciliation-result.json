@@ -1,0 +1,40 @@
+{
+  "score": 0.45,
+  "risk_level": "medium",
+  "reasoning": [
+    "Cross-page field comparison shows 2 mismatches out of 12 fields checked",
+    "Name field on page 3 differs from page 1 header ('Sayantan D.' vs 'Sayantan Das')",
+    "Date format inconsistency: DD/MM/YYYY on page 1, MM/DD/YYYY on page 2",
+    "Account number consistent across all 3 pages"
+  ],
+  "page_pairs": [
+    {
+      "source_page": 1,
+      "target_page": 2,
+      "similarity_score": 0.85,
+      "field_comparisons": [
+        { "field_name": "Account Number", "source_value": "HSBC-2026-45891", "target_value": "HSBC-2026-45891", "status": "match", "confidence": 1.0 },
+        { "field_name": "Account Holder", "source_value": "Sayantan Das", "target_value": "Sayantan Das", "status": "match", "confidence": 1.0 },
+        { "field_name": "Date", "source_value": "08/03/2026", "target_value": "03/08/2026", "status": "mismatch", "confidence": 0.6 },
+        { "field_name": "Branch Code", "source_value": "MUM-004", "target_value": "MUM-004", "status": "match", "confidence": 1.0 }
+      ]
+    },
+    {
+      "source_page": 1,
+      "target_page": 3,
+      "similarity_score": 0.72,
+      "field_comparisons": [
+        { "field_name": "Account Number", "source_value": "HSBC-2026-45891", "target_value": "HSBC-2026-45891", "status": "match", "confidence": 1.0 },
+        { "field_name": "Account Holder", "source_value": "Sayantan Das", "target_value": "Sayantan D.", "status": "mismatch", "confidence": 0.45 },
+        { "field_name": "Branch Code", "source_value": "MUM-004", "target_value": "MUM-004", "status": "match", "confidence": 1.0 },
+        { "field_name": "IFSC Code", "source_value": "HSBC0000004", "target_value": null, "status": "missing", "confidence": 0.0 }
+      ]
+    }
+  ],
+  "summary": {
+    "total_fields_checked": 12,
+    "matches": 8,
+    "mismatches": 2,
+    "missing": 1
+  }
+}

@@ -1,0 +1,12 @@
+openai>=1.0.0
+python-dotenv>=1.0.0
+# Core
+pydantic>=2.0
+pyyaml>=6.0
+python-dotenv>=1.0
+openai>=1.0
+
+# API
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9

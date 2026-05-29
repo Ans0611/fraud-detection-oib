@@ -1,0 +1,27 @@
+[weights]
+suspicious_tool = 40
+no_metadata = 15
+creator_mismatch = 8
+producer_mismatch = 5
+creator_producer_mismatch = 12
+date_mismatch = 10
+multiple_revisions = 5
+time_gap = 5
+
+[suspicious_tools]
+list = [
+    # Image editors
+    "photoshop", "gimp", "paint.net", "affinity photo",
+    "pixelmator", "coreldraw", "corel", "canva",
+    # PDF editors
+    "acrobat pro", "foxit", "nitro pro", "nitro pdf",
+    "pdf-xchange", "tracker software", "pdfelement",
+    "wondershare", "sejda", "ilovepdf", "smallpdf",
+    "master pdf editor", "pdf architect", "libreoffice draw",
+    # Automation/conversion tools
+    "wkhtmltopdf", "headless chrome", "weasyprint",
+    "pdfium", "ghostscript", "gpl ghostscript",
+    "imagemagick", "qpdf",
+    # PDF manipulation libraries
+    "4-heights", "pdf-tools",
+]

@@ -1,0 +1,44 @@
+{
+  "source_file": "uploaded-document.pdf",
+  "score": 0.62,
+  "risk_level": "high",
+  "reasoning": [
+    "Style: 5 of 8 lines show family or weight deviations (page 1)",
+    "Size: 2 lines exceed ±0.5pt threshold (page 1)",
+    "Color: 1 line has CIEDE2000 distance > 2.3 from dominant color (page 2)",
+    "Document score 0.62 (60% max-risk + 40% mean-risk blend)"
+  ],
+  "page_contributions": [
+    {
+      "page_number": 1,
+      "page_type": "text-based",
+      "score": 0.65,
+      "findings": [
+        { "code": "STYLE_FAMILY", "message": "Font family mismatch: Courier vs dominant Helvetica", "severity": "warning", "page_number": 1, "region_role": "paragraph" },
+        { "code": "STYLE_WEIGHT", "message": "Bold weight in non-header region: 'Salary' field value", "severity": "info", "page_number": 1, "region_role": "form_value" },
+        { "code": "SIZE_OUTLIER", "message": "Font size 14.0pt vs expected 11.0pt in paragraph region", "severity": "warning", "page_number": 1, "region_role": "paragraph" }
+      ]
+    },
+    {
+      "page_number": 2,
+      "page_type": "text-based",
+      "score": 0.42,
+      "findings": [
+        { "code": "COLOR_DRIFT", "message": "Color distance 4.8 (threshold 2.3) for 'Total' in table footer", "severity": "warning", "page_number": 2, "region_role": "table" }
+      ]
+    }
+  ],
+  "findings": [
+    { "code": "CROSS_PAGE_NOTE", "message": "Page 1 has higher risk (0.65) than page 2 (0.42)", "severity": "info", "page_number": null, "region_role": null }
+  ],
+  "extraction": {
+    "extractor_decision": "native-text",
+    "native_text_extractor": "pdfplumber",
+    "raster_extractor": "azure_di",
+    "raster_failure_policy": "fail_closed",
+    "threshold_profile_policy": "builtin",
+    "azure_timeout_seconds": 30,
+    "azure_max_retries": 1,
+    "page_mode_hint": "auto"
+  }
+}
